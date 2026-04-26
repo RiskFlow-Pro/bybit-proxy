@@ -1,0 +1,11 @@
+{
+  "name": "bybit-proxy",
+  "version": "1.0.0",
+  "main": "index-bybit.js",
+  "scripts": {
+    "start": "node index-bybit.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  }
+}
